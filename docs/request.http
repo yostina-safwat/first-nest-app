@@ -1,0 +1,15 @@
+### create brand
+POST http://localhost:3000/brand/create
+Content-Type: application/json
+
+{
+  "name": "samsung",
+  "description": "electronics brand",
+  "logo": "http://samsung.com"
+}
+
+### get all brands
+GET http://localhost:3000/brand?page=1&limit=5
+
+### get one brand
+GET http://localhost:3000/brand/000000000000000000000000
